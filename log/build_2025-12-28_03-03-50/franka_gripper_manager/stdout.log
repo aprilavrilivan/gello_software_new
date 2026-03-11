@@ -1,0 +1,32 @@
+running develop
+running egg_info
+creating franka_gripper_manager.egg-info
+writing franka_gripper_manager.egg-info/PKG-INFO
+writing dependency_links to franka_gripper_manager.egg-info/dependency_links.txt
+writing entry points to franka_gripper_manager.egg-info/entry_points.txt
+writing requirements to franka_gripper_manager.egg-info/requires.txt
+writing top-level names to franka_gripper_manager.egg-info/top_level.txt
+writing manifest file 'franka_gripper_manager.egg-info/SOURCES.txt'
+reading manifest file 'franka_gripper_manager.egg-info/SOURCES.txt'
+writing manifest file 'franka_gripper_manager.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/user/yktang/gello_software/ros2/install/lib/python3.10/site-packages/franka-gripper-manager.egg-link (link to .)
+Installing franka_gripper_client script to /home/user/yktang/gello_software/ros2/install/lib/franka_gripper_manager
+Installing robotiq_gripper_client script to /home/user/yktang/gello_software/ros2/install/lib/franka_gripper_manager
+
+Installed /home/user/yktang/gello_software/ros2/build/franka_gripper_manager
+running symlink_data
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/resource/franka_gripper_manager -> /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/packages
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/package.xml -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager
+creating /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/config
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/config/example_fr3_duo_config_franka_hand.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/config
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/config/robotiq_controllers.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/config
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/config/example_fr3_duo_config_robotiq.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/config
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/config/example_fr3_config_robotiq.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/config
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/config/example_fr3_config_franka_hand.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/config
+creating /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/launch
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/launch/franka_gripper_client.launch.py -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/launch
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/launch/robotiq.launch.py -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/launch
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/launch/robotiq_gripper_controller_client.launch.py -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/launch
+creating /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/urdf
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/urdf/robotiq_2f_85_gripper.urdf.xacro -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/urdf

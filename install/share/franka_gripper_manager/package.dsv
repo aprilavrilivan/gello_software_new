@@ -1,0 +1,15 @@
+source;share/franka_gripper_manager/hook/cmake_prefix_path.ps1
+source;share/franka_gripper_manager/hook/cmake_prefix_path.dsv
+source;share/franka_gripper_manager/hook/cmake_prefix_path.sh
+source;share/franka_gripper_manager/hook/ld_library_path_lib.ps1
+source;share/franka_gripper_manager/hook/ld_library_path_lib.dsv
+source;share/franka_gripper_manager/hook/ld_library_path_lib.sh
+source;share/franka_gripper_manager/hook/pythonpath.ps1
+source;share/franka_gripper_manager/hook/pythonpath.dsv
+source;share/franka_gripper_manager/hook/pythonpath.sh
+source;share/franka_gripper_manager/hook/ament_prefix_path.ps1
+source;share/franka_gripper_manager/hook/ament_prefix_path.dsv
+source;share/franka_gripper_manager/hook/ament_prefix_path.sh
+source;../build/franka_gripper_manager/share/franka_gripper_manager/hook/pythonpath_develop.ps1
+source;../build/franka_gripper_manager/share/franka_gripper_manager/hook/pythonpath_develop.dsv
+source;../build/franka_gripper_manager/share/franka_gripper_manager/hook/pythonpath_develop.sh

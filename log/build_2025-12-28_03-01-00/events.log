@@ -1,0 +1,572 @@
+[0.000000] (-) TimerEvent: {}
+[0.000505] (-) JobUnselected: {'identifier': 'franka_gello_state_publisher'}
+[0.001020] (-) JobUnselected: {'identifier': 'franka_gripper_manager'}
+[0.001312] (franka_fr3_arm_controllers) JobQueued: {'identifier': 'franka_fr3_arm_controllers', 'dependencies': OrderedDict()}
+[0.001541] (franka_fr3_arm_controllers) JobStarted: {'identifier': 'franka_fr3_arm_controllers'}
+[0.040324] (franka_fr3_arm_controllers) JobProgress: {'identifier': 'franka_fr3_arm_controllers', 'progress': 'cmake'}
+[0.041798] (franka_fr3_arm_controllers) Command: {'cmd': ['/usr/bin/cmake', '/home/user/yktang/gello_software/ros2/src/franka_fr3_arm_controllers', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/user/yktang/gello_software/ros2/install'], 'cwd': '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(franka_utils_3.10)'), ('HOSTNAME', 'rog'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/install/franka_robot_state_broadcaster/lib:/ros2_ws/install/franka_example_controllers/lib:/ros2_ws/install/franka_semantic_components/lib:/ros2_ws/install/franka_ign_ros2_control/lib:/ros2_ws/install/franka_hardware/lib:/ros2_ws/install/franka_gripper/lib:/ros2_ws/install/libfranka/lib:/ros2_ws/install/integration_launch_testing/lib:/ros2_ws/install/franka_msgs/lib:/ros2_ws/install/franka_gripper_wrapper/lib:/ros2_ws/install/aruco_msgs/lib:/ros2_ws/install/aruco/lib:/home/user/yktang/gello_software/ros2/install/franka_fr3_arm_controllers/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/user/.vscode-server/bin/7adae6a56e34cb64d08899664b814cf620465925/bin/helpers/browser.sh'), ('HOME', '/home/user'), ('CONDA_SHLVL', '2'), ('OLDPWD', '/home/user/yktang/gello_software'), ('TERM_PROGRAM_VERSION', '1.102.1'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-b5fc34f3-9db4-4450-a3e0-c13e98954635.sock'), ('ROS_PYTHON_VERSION', '3'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/home/user/yktang/gello_software/install:/ros2_ws/install:/home/user/yktang/gello_software/ros2/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-5b70bd84-6c94-481d-b897-7f131be332d3.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/ros2_ws/install/libfranka/lib/pkgconfig'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/ros2_ws/install/libfranka/bin:/ros2_ws/install/aruco_ros2/bin:/home/user/miniconda3/envs/franka_utils_3.10/bin:/home/user/miniconda3/condabin:/opt/ros/humble/bin:/home/user/.vscode-server/bin/7adae6a56e34cb64d08899664b814cf620465925/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-5b70bd84-6c94-481d-b897-7f131be332d3.sock","/home/user/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('CONDA_PREFIX_1', '/home/user/miniconda3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-5b70bd84-6c94-481d-b897-7f131be332d3.sock'), ('AMENT_PREFIX_PATH', '/home/user/yktang/gello_software/ros2/install:/ros2_ws/install/franka_ros2:/ros2_ws/install/franka_bringup:/ros2_ws/install/franka_robot_state_broadcaster:/ros2_ws/install/franka_example_controllers:/ros2_ws/install/franka_semantic_components:/ros2_ws/install/franka_gazebo_bringup:/ros2_ws/install/franka_ign_ros2_control:/ros2_ws/install/franka_fr3_moveit_config:/ros2_ws/install/franka_hardware:/ros2_ws/install/franka_gripper:/ros2_ws/install/integration_launch_testing:/ros2_ws/install/franka_msgs:/ros2_ws/install/franka_gripper_wrapper:/ros2_ws/install/franka_description:/ros2_ws/install/aruco_ros2:/ros2_ws/install/aruco_msgs:/ros2_ws/install/aruco:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher:/home/user/yktang/gello_software/ros2/install/franka_fr3_arm_controllers:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/user/miniconda3/bin/python'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/sh'), ('CONDA_DEFAULT_ENV', 'franka_utils_3.10'), ('PWD', '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers'), ('LC_ALL', 'C.UTF-8'), ('CONDA_EXE', '/home/user/miniconda3/bin/conda'), ('PYTHONPATH', '/home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher:/home/user/yktang/gello_software/ros2/install/lib/python3.10/site-packages:/home/balen/Projects/yktang/gello_software/ros2/build/franka_gello_state_publisher:/ros2_ws/install/franka_gripper/lib/python3.10/site-packages:/ros2_ws/install/franka_msgs/lib/python3.10/site-packages:/ros2_ws/install/franka_gripper_wrapper/lib/python3.10/site-packages:/ros2_ws/install/aruco_msgs/lib/python3.10/site-packages:/home/user/yktang/gello_software/install/gello/lib/python3.10/site-packages:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager/lib/python3.10/site-packages:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src'), ('CONDA_PREFIX', '/home/user/miniconda3/envs/franka_utils_3.10'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/install/franka_ros2:/ros2_ws/install/franka_bringup:/ros2_ws/install/franka_robot_state_broadcaster:/ros2_ws/install/franka_example_controllers:/ros2_ws/install/franka_semantic_components:/ros2_ws/install/franka_gazebo_bringup:/ros2_ws/install/franka_ign_ros2_control:/ros2_ws/install/franka_fr3_moveit_config:/ros2_ws/install/franka_hardware:/ros2_ws/install/franka_gripper:/ros2_ws/install/libfranka:/ros2_ws/install/integration_launch_testing:/ros2_ws/install/franka_msgs:/ros2_ws/install/franka_gripper_wrapper:/ros2_ws/install/franka_description:/ros2_ws/install/aruco_ros2:/ros2_ws/install/aruco_msgs:/ros2_ws/install/aruco:/home/user/yktang/gello_software/ros2/install/franka_fr3_arm_controllers:/home/user/yktang/gello_software/ros2/install:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher:/opt/ros/humble')]), 'shell': False}
+[0.099487] (-) TimerEvent: {}
+[0.199948] (-) TimerEvent: {}
+[0.300406] (-) TimerEvent: {}
+[0.400860] (-) TimerEvent: {}
+[0.493545] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- The C compiler identification is GNU 12.1.0\n'}
+[0.500972] (-) TimerEvent: {}
+[0.601393] (-) TimerEvent: {}
+[0.701769] (-) TimerEvent: {}
+[0.756934] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.801907] (-) TimerEvent: {}
+[0.804963] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.902040] (-) TimerEvent: {}
+[1.002466] (-) TimerEvent: {}
+[1.022742] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.043827] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Check for working C compiler: /home/user/miniconda3/envs/franka_utils_3.10/bin/cc - skipped\n'}
+[1.046029] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.049129] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.071257] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.102589] (-) TimerEvent: {}
+[1.203040] (-) TimerEvent: {}
+[1.295614] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.303157] (-) TimerEvent: {}
+[1.312099] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.312683] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.313735] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.356015] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.403262] (-) TimerEvent: {}
+[1.503604] (-) TimerEvent: {}
+[1.603989] (-) TimerEvent: {}
+[1.704345] (-) TimerEvent: {}
+[1.804740] (-) TimerEvent: {}
+[1.905138] (-) TimerEvent: {}
+[2.005619] (-) TimerEvent: {}
+[2.106085] (-) TimerEvent: {}
+[2.163890] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found Python3: /home/user/miniconda3/envs/franka_utils_3.10/bin/python3 (found version "3.10.18") found components: Interpreter \n'}
+[2.206207] (-) TimerEvent: {}
+[2.298898] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[2.306320] (-) TimerEvent: {}
+[2.406748] (-) TimerEvent: {}
+[2.507168] (-) TimerEvent: {}
+[2.507776] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[2.607276] (-) TimerEvent: {}
+[2.707627] (-) TimerEvent: {}
+[2.711218] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[2.740393] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.779452] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.807752] (-) TimerEvent: {}
+[2.824914] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.891027] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.907878] (-) TimerEvent: {}
+[3.008236] (-) TimerEvent: {}
+[3.084579] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.098933] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.108325] (-) TimerEvent: {}
+[3.208652] (-) TimerEvent: {}
+[3.309019] (-) TimerEvent: {}
+[3.409414] (-) TimerEvent: {}
+[3.438473] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[3.509528] (-) TimerEvent: {}
+[3.520980] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[3.609646] (-) TimerEvent: {}
+[3.654473] (franka_fr3_arm_controllers) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.706500] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[3.709739] (-) TimerEvent: {}
+[3.810071] (-) TimerEvent: {}
+[3.910504] (-) TimerEvent: {}
+[3.913493] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[3.914469] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[4.010631] (-) TimerEvent: {}
+[4.111069] (-) TimerEvent: {}
+[4.144311] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[4.146279] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[4.211192] (-) TimerEvent: {}
+[4.311583] (-) TimerEvent: {}
+[4.317358] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found controller_interface: 2.51.0 (/opt/ros/humble/share/controller_interface/cmake)\n'}
+[4.411723] (-) TimerEvent: {}
+[4.512092] (-) TimerEvent: {}
+[4.612477] (-) TimerEvent: {}
+[4.712938] (-) TimerEvent: {}
+[4.813335] (-) TimerEvent: {}
+[4.843183] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found franka_msgs: 2.0.2 (/ros2_ws/install/franka_msgs/share/franka_msgs/cmake)\n'}
+[4.913479] (-) TimerEvent: {}
+[4.930145] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found franka_semantic_components: 2.0.2 (/ros2_ws/install/franka_semantic_components/share/franka_semantic_components/cmake)\n'}
+[5.013595] (-) TimerEvent: {}
+[5.052515] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found moveit_core: 2.5.9 (/opt/ros/humble/share/moveit_core/cmake)\n'}
+[5.113728] (-) TimerEvent: {}
+[5.214096] (-) TimerEvent: {}
+[5.242915] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread \n'}
+[5.314233] (-) TimerEvent: {}
+[5.401282] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)\n'}
+[5.414340] (-) TimerEvent: {}
+[5.495530] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem \n'}
+[5.514471] (-) TimerEvent: {}
+[5.614943] (-) TimerEvent: {}
+[5.715287] (-) TimerEvent: {}
+[5.794602] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- library: /usr/lib/x86_64-linux-gnu/libcurl.so\n'}
+[5.815420] (-) TimerEvent: {}
+[5.915840] (-) TimerEvent: {}
+[5.942332] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[5.942635] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[6.015954] (-) TimerEvent: {}
+[6.116320] (-) TimerEvent: {}
+[6.216699] (-) TimerEvent: {}
+[6.317057] (-) TimerEvent: {}
+[6.417427] (-) TimerEvent: {}
+[6.517842] (-) TimerEvent: {}
+[6.539074] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.11 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[6.560562] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found ament_cmake_clang_format: 0.12.12 (/opt/ros/humble/share/ament_cmake_clang_format/cmake)\n'}
+[6.578937] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found ament_cmake_copyright: 0.12.12 (/opt/ros/humble/share/ament_cmake_copyright/cmake)\n'}
+[6.592799] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found ament_cmake_cppcheck: 0.12.12 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)\n'}
+[6.607125] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found ament_cmake_lint_cmake: 0.12.12 (/opt/ros/humble/share/ament_cmake_lint_cmake/cmake)\n'}
+[6.617921] (-) TimerEvent: {}
+[6.618886] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Found ament_cmake_xmllint: 0.12.12 (/opt/ros/humble/share/ament_cmake_xmllint/cmake)\n'}
+[6.647632] (franka_fr3_arm_controllers) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[6.718043] (-) TimerEvent: {}
+[6.818423] (-) TimerEvent: {}
+[6.895486] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.918563] (-) TimerEvent: {}
+[7.019080] (-) TimerEvent: {}
+[7.044983] (franka_fr3_arm_controllers) StderrLine: {'line': b'\x1b[33mCMake Warning at CMakeLists.txt:40 (add_library):\n'}
+[7.045358] (franka_fr3_arm_controllers) StderrLine: {'line': b'  Cannot generate a safe runtime search path for target\n'}
+[7.045515] (franka_fr3_arm_controllers) StderrLine: {'line': b'  franka_fr3_arm_controllers because files in some directories may conflict\n'}
+[7.045684] (franka_fr3_arm_controllers) StderrLine: {'line': b'  with libraries in implicit directories:\n'}
+[7.045826] (franka_fr3_arm_controllers) StderrLine: {'line': b'\n'}
+[7.045948] (franka_fr3_arm_controllers) StderrLine: {'line': b'    runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:\n'}
+[7.046069] (franka_fr3_arm_controllers) StderrLine: {'line': b'      /home/user/miniconda3/envs/franka_utils_3.10/lib\n'}
+[7.046186] (franka_fr3_arm_controllers) StderrLine: {'line': b'\n'}
+[7.046304] (franka_fr3_arm_controllers) StderrLine: {'line': b'  Some of these libraries may not be found correctly.\n'}
+[7.046425] (franka_fr3_arm_controllers) StderrLine: {'line': b'\n'}
+[7.046548] (franka_fr3_arm_controllers) StderrLine: {'line': b'\x1b[0m\n'}
+[7.119189] (-) TimerEvent: {}
+[7.120685] (franka_fr3_arm_controllers) StderrLine: {'line': b'\x1b[33mCMake Warning at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):\n'}
+[7.120962] (franka_fr3_arm_controllers) StderrLine: {'line': b'  Cannot generate a safe runtime search path for target\n'}
+[7.121060] (franka_fr3_arm_controllers) StderrLine: {'line': b'  test_joint_impedance_controller because files in some directories may\n'}
+[7.121143] (franka_fr3_arm_controllers) StderrLine: {'line': b'  conflict with libraries in implicit directories:\n'}
+[7.121225] (franka_fr3_arm_controllers) StderrLine: {'line': b'\n'}
+[7.121308] (franka_fr3_arm_controllers) StderrLine: {'line': b'    runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:\n'}
+[7.121395] (franka_fr3_arm_controllers) StderrLine: {'line': b'      /home/user/miniconda3/envs/franka_utils_3.10/lib\n'}
+[7.121474] (franka_fr3_arm_controllers) StderrLine: {'line': b'\n'}
+[7.121549] (franka_fr3_arm_controllers) StderrLine: {'line': b'  Some of these libraries may not be found correctly.\n'}
+[7.121623] (franka_fr3_arm_controllers) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[7.121715] (franka_fr3_arm_controllers) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)\n'}
+[7.121798] (franka_fr3_arm_controllers) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)\n'}
+[7.121871] (franka_fr3_arm_controllers) StderrLine: {'line': b'  CMakeLists.txt:115 (ament_add_gtest)\n'}
+[7.122010] (franka_fr3_arm_controllers) StderrLine: {'line': b'\n'}
+[7.122119] (franka_fr3_arm_controllers) StderrLine: {'line': b'\x1b[0m\n'}
+[7.129991] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Generating done\n'}
+[7.157973] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Build files have been written to: /home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers\n'}
+[7.186181] (franka_fr3_arm_controllers) CommandEnded: {'returncode': 0}
+[7.187766] (franka_fr3_arm_controllers) JobProgress: {'identifier': 'franka_fr3_arm_controllers', 'progress': 'build'}
+[7.189728] (franka_fr3_arm_controllers) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers', '--', '-j16', '-l16'], 'cwd': '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(franka_utils_3.10)'), ('HOSTNAME', 'rog'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/install/franka_robot_state_broadcaster/lib:/ros2_ws/install/franka_example_controllers/lib:/ros2_ws/install/franka_semantic_components/lib:/ros2_ws/install/franka_ign_ros2_control/lib:/ros2_ws/install/franka_hardware/lib:/ros2_ws/install/franka_gripper/lib:/ros2_ws/install/libfranka/lib:/ros2_ws/install/integration_launch_testing/lib:/ros2_ws/install/franka_msgs/lib:/ros2_ws/install/franka_gripper_wrapper/lib:/ros2_ws/install/aruco_msgs/lib:/ros2_ws/install/aruco/lib:/home/user/yktang/gello_software/ros2/install/franka_fr3_arm_controllers/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/user/.vscode-server/bin/7adae6a56e34cb64d08899664b814cf620465925/bin/helpers/browser.sh'), ('HOME', '/home/user'), ('CONDA_SHLVL', '2'), ('OLDPWD', '/home/user/yktang/gello_software'), ('TERM_PROGRAM_VERSION', '1.102.1'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-b5fc34f3-9db4-4450-a3e0-c13e98954635.sock'), ('ROS_PYTHON_VERSION', '3'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/home/user/yktang/gello_software/install:/ros2_ws/install:/home/user/yktang/gello_software/ros2/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-5b70bd84-6c94-481d-b897-7f131be332d3.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/ros2_ws/install/libfranka/lib/pkgconfig'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/ros2_ws/install/libfranka/bin:/ros2_ws/install/aruco_ros2/bin:/home/user/miniconda3/envs/franka_utils_3.10/bin:/home/user/miniconda3/condabin:/opt/ros/humble/bin:/home/user/.vscode-server/bin/7adae6a56e34cb64d08899664b814cf620465925/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-5b70bd84-6c94-481d-b897-7f131be332d3.sock","/home/user/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('CONDA_PREFIX_1', '/home/user/miniconda3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-5b70bd84-6c94-481d-b897-7f131be332d3.sock'), ('AMENT_PREFIX_PATH', '/home/user/yktang/gello_software/ros2/install:/ros2_ws/install/franka_ros2:/ros2_ws/install/franka_bringup:/ros2_ws/install/franka_robot_state_broadcaster:/ros2_ws/install/franka_example_controllers:/ros2_ws/install/franka_semantic_components:/ros2_ws/install/franka_gazebo_bringup:/ros2_ws/install/franka_ign_ros2_control:/ros2_ws/install/franka_fr3_moveit_config:/ros2_ws/install/franka_hardware:/ros2_ws/install/franka_gripper:/ros2_ws/install/integration_launch_testing:/ros2_ws/install/franka_msgs:/ros2_ws/install/franka_gripper_wrapper:/ros2_ws/install/franka_description:/ros2_ws/install/aruco_ros2:/ros2_ws/install/aruco_msgs:/ros2_ws/install/aruco:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher:/home/user/yktang/gello_software/ros2/install/franka_fr3_arm_controllers:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/user/miniconda3/bin/python'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/sh'), ('CONDA_DEFAULT_ENV', 'franka_utils_3.10'), ('PWD', '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers'), ('LC_ALL', 'C.UTF-8'), ('CONDA_EXE', '/home/user/miniconda3/bin/conda'), ('PYTHONPATH', '/home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher:/home/user/yktang/gello_software/ros2/install/lib/python3.10/site-packages:/home/balen/Projects/yktang/gello_software/ros2/build/franka_gello_state_publisher:/ros2_ws/install/franka_gripper/lib/python3.10/site-packages:/ros2_ws/install/franka_msgs/lib/python3.10/site-packages:/ros2_ws/install/franka_gripper_wrapper/lib/python3.10/site-packages:/ros2_ws/install/aruco_msgs/lib/python3.10/site-packages:/home/user/yktang/gello_software/install/gello/lib/python3.10/site-packages:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager/lib/python3.10/site-packages:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src'), ('CONDA_PREFIX', '/home/user/miniconda3/envs/franka_utils_3.10'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/install/franka_ros2:/ros2_ws/install/franka_bringup:/ros2_ws/install/franka_robot_state_broadcaster:/ros2_ws/install/franka_example_controllers:/ros2_ws/install/franka_semantic_components:/ros2_ws/install/franka_gazebo_bringup:/ros2_ws/install/franka_ign_ros2_control:/ros2_ws/install/franka_fr3_moveit_config:/ros2_ws/install/franka_hardware:/ros2_ws/install/franka_gripper:/ros2_ws/install/libfranka:/ros2_ws/install/integration_launch_testing:/ros2_ws/install/franka_msgs:/ros2_ws/install/franka_gripper_wrapper:/ros2_ws/install/franka_description:/ros2_ws/install/aruco_ros2:/ros2_ws/install/aruco_msgs:/ros2_ws/install/aruco:/home/user/yktang/gello_software/ros2/install/franka_fr3_arm_controllers:/home/user/yktang/gello_software/ros2/install:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher:/opt/ros/humble')]), 'shell': False}
+[7.219334] (-) TimerEvent: {}
+[7.319749] (-) TimerEvent: {}
+[7.355475] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/franka_fr3_arm_controllers.dir/src/motion_generator.cpp.o\x1b[0m\n'}
+[7.356166] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[7.356799] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[7.357388] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/franka_fr3_arm_controllers.dir/src/joint_impedance_controller.cpp.o\x1b[0m\n'}
+[7.419878] (-) TimerEvent: {}
+[7.520382] (-) TimerEvent: {}
+[7.621008] (-) TimerEvent: {}
+[7.721509] (-) TimerEvent: {}
+[7.822007] (-) TimerEvent: {}
+[7.922490] (-) TimerEvent: {}
+[8.023804] (-) TimerEvent: {}
+[8.124378] (-) TimerEvent: {}
+[8.224858] (-) TimerEvent: {}
+[8.325323] (-) TimerEvent: {}
+[8.425846] (-) TimerEvent: {}
+[8.526549] (-) TimerEvent: {}
+[8.628504] (-) TimerEvent: {}
+[8.729230] (-) TimerEvent: {}
+[8.830506] (-) TimerEvent: {}
+[8.931270] (-) TimerEvent: {}
+[9.032052] (-) TimerEvent: {}
+[9.132717] (-) TimerEvent: {}
+[9.233197] (-) TimerEvent: {}
+[9.333789] (-) TimerEvent: {}
+[9.434277] (-) TimerEvent: {}
+[9.534762] (-) TimerEvent: {}
+[9.635251] (-) TimerEvent: {}
+[9.735785] (-) TimerEvent: {}
+[9.836404] (-) TimerEvent: {}
+[9.891198] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[ 45%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[9.936601] (-) TimerEvent: {}
+[10.037184] (-) TimerEvent: {}
+[10.137826] (-) TimerEvent: {}
+[10.238478] (-) TimerEvent: {}
+[10.243703] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[ 45%] Built target gtest_main\n'}
+[10.338621] (-) TimerEvent: {}
+[10.439150] (-) TimerEvent: {}
+[10.539727] (-) TimerEvent: {}
+[10.640178] (-) TimerEvent: {}
+[10.740703] (-) TimerEvent: {}
+[10.841206] (-) TimerEvent: {}
+[10.941707] (-) TimerEvent: {}
+[11.042149] (-) TimerEvent: {}
+[11.142640] (-) TimerEvent: {}
+[11.243183] (-) TimerEvent: {}
+[11.343725] (-) TimerEvent: {}
+[11.444166] (-) TimerEvent: {}
+[11.544597] (-) TimerEvent: {}
+[11.645128] (-) TimerEvent: {}
+[11.745577] (-) TimerEvent: {}
+[11.846112] (-) TimerEvent: {}
+[11.946564] (-) TimerEvent: {}
+[12.047087] (-) TimerEvent: {}
+[12.147560] (-) TimerEvent: {}
+[12.248097] (-) TimerEvent: {}
+[12.348551] (-) TimerEvent: {}
+[12.449079] (-) TimerEvent: {}
+[12.549575] (-) TimerEvent: {}
+[12.650007] (-) TimerEvent: {}
+[12.750387] (-) TimerEvent: {}
+[12.850848] (-) TimerEvent: {}
+[12.951319] (-) TimerEvent: {}
+[13.051734] (-) TimerEvent: {}
+[13.152152] (-) TimerEvent: {}
+[13.252524] (-) TimerEvent: {}
+[13.352997] (-) TimerEvent: {}
+[13.453351] (-) TimerEvent: {}
+[13.553734] (-) TimerEvent: {}
+[13.654049] (-) TimerEvent: {}
+[13.754396] (-) TimerEvent: {}
+[13.854846] (-) TimerEvent: {}
+[13.955219] (-) TimerEvent: {}
+[14.055569] (-) TimerEvent: {}
+[14.155928] (-) TimerEvent: {}
+[14.256256] (-) TimerEvent: {}
+[14.356573] (-) TimerEvent: {}
+[14.456908] (-) TimerEvent: {}
+[14.557270] (-) TimerEvent: {}
+[14.657592] (-) TimerEvent: {}
+[14.757960] (-) TimerEvent: {}
+[14.858403] (-) TimerEvent: {}
+[14.958752] (-) TimerEvent: {}
+[15.059082] (-) TimerEvent: {}
+[15.159414] (-) TimerEvent: {}
+[15.259740] (-) TimerEvent: {}
+[15.360065] (-) TimerEvent: {}
+[15.460393] (-) TimerEvent: {}
+[15.560734] (-) TimerEvent: {}
+[15.661077] (-) TimerEvent: {}
+[15.761526] (-) TimerEvent: {}
+[15.861897] (-) TimerEvent: {}
+[15.892043] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[15.962010] (-) TimerEvent: {}
+[16.062352] (-) TimerEvent: {}
+[16.162696] (-) TimerEvent: {}
+[16.176138] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[ 54%] Built target gtest\n'}
+[16.262808] (-) TimerEvent: {}
+[16.363152] (-) TimerEvent: {}
+[16.463517] (-) TimerEvent: {}
+[16.563842] (-) TimerEvent: {}
+[16.664167] (-) TimerEvent: {}
+[16.764505] (-) TimerEvent: {}
+[16.864918] (-) TimerEvent: {}
+[16.965225] (-) TimerEvent: {}
+[17.065583] (-) TimerEvent: {}
+[17.165966] (-) TimerEvent: {}
+[17.266290] (-) TimerEvent: {}
+[17.366601] (-) TimerEvent: {}
+[17.466945] (-) TimerEvent: {}
+[17.567237] (-) TimerEvent: {}
+[17.667571] (-) TimerEvent: {}
+[17.767984] (-) TimerEvent: {}
+[17.868410] (-) TimerEvent: {}
+[17.968741] (-) TimerEvent: {}
+[18.069060] (-) TimerEvent: {}
+[18.169371] (-) TimerEvent: {}
+[18.269703] (-) TimerEvent: {}
+[18.370004] (-) TimerEvent: {}
+[18.470353] (-) TimerEvent: {}
+[18.570707] (-) TimerEvent: {}
+[18.671043] (-) TimerEvent: {}
+[18.771376] (-) TimerEvent: {}
+[18.871729] (-) TimerEvent: {}
+[18.972095] (-) TimerEvent: {}
+[19.072540] (-) TimerEvent: {}
+[19.172910] (-) TimerEvent: {}
+[19.273362] (-) TimerEvent: {}
+[19.373677] (-) TimerEvent: {}
+[19.474009] (-) TimerEvent: {}
+[19.574398] (-) TimerEvent: {}
+[19.674836] (-) TimerEvent: {}
+[19.775178] (-) TimerEvent: {}
+[19.875529] (-) TimerEvent: {}
+[19.975943] (-) TimerEvent: {}
+[20.076323] (-) TimerEvent: {}
+[20.176737] (-) TimerEvent: {}
+[20.277138] (-) TimerEvent: {}
+[20.377486] (-) TimerEvent: {}
+[20.477908] (-) TimerEvent: {}
+[20.578295] (-) TimerEvent: {}
+[20.678755] (-) TimerEvent: {}
+[20.779063] (-) TimerEvent: {}
+[20.879395] (-) TimerEvent: {}
+[20.979730] (-) TimerEvent: {}
+[21.080060] (-) TimerEvent: {}
+[21.180383] (-) TimerEvent: {}
+[21.280737] (-) TimerEvent: {}
+[21.381067] (-) TimerEvent: {}
+[21.481365] (-) TimerEvent: {}
+[21.581649] (-) TimerEvent: {}
+[21.681999] (-) TimerEvent: {}
+[21.782369] (-) TimerEvent: {}
+[21.882832] (-) TimerEvent: {}
+[21.983408] (-) TimerEvent: {}
+[22.083758] (-) TimerEvent: {}
+[22.184128] (-) TimerEvent: {}
+[22.284525] (-) TimerEvent: {}
+[22.384850] (-) TimerEvent: {}
+[22.485155] (-) TimerEvent: {}
+[22.585612] (-) TimerEvent: {}
+[22.685957] (-) TimerEvent: {}
+[22.786309] (-) TimerEvent: {}
+[22.886622] (-) TimerEvent: {}
+[22.986978] (-) TimerEvent: {}
+[23.087287] (-) TimerEvent: {}
+[23.187612] (-) TimerEvent: {}
+[23.288006] (-) TimerEvent: {}
+[23.388374] (-) TimerEvent: {}
+[23.488702] (-) TimerEvent: {}
+[23.589008] (-) TimerEvent: {}
+[23.689326] (-) TimerEvent: {}
+[23.789639] (-) TimerEvent: {}
+[23.889988] (-) TimerEvent: {}
+[23.990312] (-) TimerEvent: {}
+[24.090621] (-) TimerEvent: {}
+[24.190988] (-) TimerEvent: {}
+[24.291313] (-) TimerEvent: {}
+[24.391646] (-) TimerEvent: {}
+[24.491985] (-) TimerEvent: {}
+[24.592305] (-) TimerEvent: {}
+[24.692642] (-) TimerEvent: {}
+[24.793028] (-) TimerEvent: {}
+[24.893349] (-) TimerEvent: {}
+[24.993747] (-) TimerEvent: {}
+[25.094124] (-) TimerEvent: {}
+[25.194456] (-) TimerEvent: {}
+[25.294764] (-) TimerEvent: {}
+[25.395093] (-) TimerEvent: {}
+[25.495423] (-) TimerEvent: {}
+[25.595755] (-) TimerEvent: {}
+[25.696083] (-) TimerEvent: {}
+[25.796518] (-) TimerEvent: {}
+[25.896831] (-) TimerEvent: {}
+[25.997175] (-) TimerEvent: {}
+[26.097506] (-) TimerEvent: {}
+[26.197832] (-) TimerEvent: {}
+[26.298165] (-) TimerEvent: {}
+[26.398470] (-) TimerEvent: {}
+[26.498854] (-) TimerEvent: {}
+[26.599157] (-) TimerEvent: {}
+[26.699485] (-) TimerEvent: {}
+[26.710367] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[ 63%] \x1b[32m\x1b[1mLinking CXX shared library libfranka_fr3_arm_controllers.so\x1b[0m\n'}
+[26.799601] (-) TimerEvent: {}
+[26.900002] (-) TimerEvent: {}
+[27.000334] (-) TimerEvent: {}
+[27.100649] (-) TimerEvent: {}
+[27.201025] (-) TimerEvent: {}
+[27.301434] (-) TimerEvent: {}
+[27.401917] (-) TimerEvent: {}
+[27.502242] (-) TimerEvent: {}
+[27.602595] (-) TimerEvent: {}
+[27.702937] (-) TimerEvent: {}
+[27.803284] (-) TimerEvent: {}
+[27.903687] (-) TimerEvent: {}
+[27.952196] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[ 63%] Built target franka_fr3_arm_controllers\n'}
+[27.996276] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding CXX object CMakeFiles/test_joint_impedance_controller.dir/test/invalid_configuration_test.cpp.o\x1b[0m\n'}
+[27.996599] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding CXX object CMakeFiles/test_joint_impedance_controller.dir/test/test_joint_impedance_controller.cpp.o\x1b[0m\n'}
+[28.001058] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object CMakeFiles/test_joint_impedance_controller.dir/test/setup_test.cpp.o\x1b[0m\n'}
+[28.003761] (-) TimerEvent: {}
+[28.104070] (-) TimerEvent: {}
+[28.204447] (-) TimerEvent: {}
+[28.304852] (-) TimerEvent: {}
+[28.405192] (-) TimerEvent: {}
+[28.505564] (-) TimerEvent: {}
+[28.605944] (-) TimerEvent: {}
+[28.706272] (-) TimerEvent: {}
+[28.806814] (-) TimerEvent: {}
+[28.907149] (-) TimerEvent: {}
+[29.007507] (-) TimerEvent: {}
+[29.107868] (-) TimerEvent: {}
+[29.208257] (-) TimerEvent: {}
+[29.308637] (-) TimerEvent: {}
+[29.409150] (-) TimerEvent: {}
+[29.509515] (-) TimerEvent: {}
+[29.609881] (-) TimerEvent: {}
+[29.710244] (-) TimerEvent: {}
+[29.810695] (-) TimerEvent: {}
+[29.911771] (-) TimerEvent: {}
+[30.012236] (-) TimerEvent: {}
+[30.112708] (-) TimerEvent: {}
+[30.213139] (-) TimerEvent: {}
+[30.313573] (-) TimerEvent: {}
+[30.414124] (-) TimerEvent: {}
+[30.514610] (-) TimerEvent: {}
+[30.615040] (-) TimerEvent: {}
+[30.715420] (-) TimerEvent: {}
+[30.815888] (-) TimerEvent: {}
+[30.916298] (-) TimerEvent: {}
+[31.016786] (-) TimerEvent: {}
+[31.117294] (-) TimerEvent: {}
+[31.217700] (-) TimerEvent: {}
+[31.318078] (-) TimerEvent: {}
+[31.418510] (-) TimerEvent: {}
+[31.518923] (-) TimerEvent: {}
+[31.619336] (-) TimerEvent: {}
+[31.719720] (-) TimerEvent: {}
+[31.820123] (-) TimerEvent: {}
+[31.920560] (-) TimerEvent: {}
+[32.021000] (-) TimerEvent: {}
+[32.121406] (-) TimerEvent: {}
+[32.221812] (-) TimerEvent: {}
+[32.322184] (-) TimerEvent: {}
+[32.422570] (-) TimerEvent: {}
+[32.523040] (-) TimerEvent: {}
+[32.623528] (-) TimerEvent: {}
+[32.724021] (-) TimerEvent: {}
+[32.824426] (-) TimerEvent: {}
+[32.924857] (-) TimerEvent: {}
+[33.025301] (-) TimerEvent: {}
+[33.125767] (-) TimerEvent: {}
+[33.226170] (-) TimerEvent: {}
+[33.326558] (-) TimerEvent: {}
+[33.427029] (-) TimerEvent: {}
+[33.527506] (-) TimerEvent: {}
+[33.627908] (-) TimerEvent: {}
+[33.728280] (-) TimerEvent: {}
+[33.828671] (-) TimerEvent: {}
+[33.929051] (-) TimerEvent: {}
+[34.029445] (-) TimerEvent: {}
+[34.129825] (-) TimerEvent: {}
+[34.230171] (-) TimerEvent: {}
+[34.330528] (-) TimerEvent: {}
+[34.430932] (-) TimerEvent: {}
+[34.531400] (-) TimerEvent: {}
+[34.631889] (-) TimerEvent: {}
+[34.732323] (-) TimerEvent: {}
+[34.832760] (-) TimerEvent: {}
+[34.933185] (-) TimerEvent: {}
+[35.033621] (-) TimerEvent: {}
+[35.134047] (-) TimerEvent: {}
+[35.234488] (-) TimerEvent: {}
+[35.334970] (-) TimerEvent: {}
+[35.435404] (-) TimerEvent: {}
+[35.535890] (-) TimerEvent: {}
+[35.636361] (-) TimerEvent: {}
+[35.736780] (-) TimerEvent: {}
+[35.837216] (-) TimerEvent: {}
+[35.937633] (-) TimerEvent: {}
+[36.038077] (-) TimerEvent: {}
+[36.138504] (-) TimerEvent: {}
+[36.238850] (-) TimerEvent: {}
+[36.339296] (-) TimerEvent: {}
+[36.439722] (-) TimerEvent: {}
+[36.540079] (-) TimerEvent: {}
+[36.640526] (-) TimerEvent: {}
+[36.740934] (-) TimerEvent: {}
+[36.841310] (-) TimerEvent: {}
+[36.941746] (-) TimerEvent: {}
+[37.042153] (-) TimerEvent: {}
+[37.142536] (-) TimerEvent: {}
+[37.243010] (-) TimerEvent: {}
+[37.343378] (-) TimerEvent: {}
+[37.443736] (-) TimerEvent: {}
+[37.544096] (-) TimerEvent: {}
+[37.644486] (-) TimerEvent: {}
+[37.744860] (-) TimerEvent: {}
+[37.845260] (-) TimerEvent: {}
+[37.945645] (-) TimerEvent: {}
+[38.046086] (-) TimerEvent: {}
+[38.146471] (-) TimerEvent: {}
+[38.247016] (-) TimerEvent: {}
+[38.347435] (-) TimerEvent: {}
+[38.447928] (-) TimerEvent: {}
+[38.548368] (-) TimerEvent: {}
+[38.648752] (-) TimerEvent: {}
+[38.749073] (-) TimerEvent: {}
+[38.849421] (-) TimerEvent: {}
+[38.949770] (-) TimerEvent: {}
+[39.050102] (-) TimerEvent: {}
+[39.150432] (-) TimerEvent: {}
+[39.250777] (-) TimerEvent: {}
+[39.351168] (-) TimerEvent: {}
+[39.451507] (-) TimerEvent: {}
+[39.551854] (-) TimerEvent: {}
+[39.652181] (-) TimerEvent: {}
+[39.752491] (-) TimerEvent: {}
+[39.852841] (-) TimerEvent: {}
+[39.953177] (-) TimerEvent: {}
+[40.053670] (-) TimerEvent: {}
+[40.154020] (-) TimerEvent: {}
+[40.254356] (-) TimerEvent: {}
+[40.354768] (-) TimerEvent: {}
+[40.455167] (-) TimerEvent: {}
+[40.555487] (-) TimerEvent: {}
+[40.655832] (-) TimerEvent: {}
+[40.756149] (-) TimerEvent: {}
+[40.856471] (-) TimerEvent: {}
+[40.956838] (-) TimerEvent: {}
+[41.057209] (-) TimerEvent: {}
+[41.157534] (-) TimerEvent: {}
+[41.257892] (-) TimerEvent: {}
+[41.358265] (-) TimerEvent: {}
+[41.458652] (-) TimerEvent: {}
+[41.526298] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable test_joint_impedance_controller\x1b[0m\n'}
+[41.558776] (-) TimerEvent: {}
+[41.659177] (-) TimerEvent: {}
+[41.759532] (-) TimerEvent: {}
+[41.859904] (-) TimerEvent: {}
+[41.960243] (-) TimerEvent: {}
+[42.060573] (-) TimerEvent: {}
+[42.160939] (-) TimerEvent: {}
+[42.261276] (-) TimerEvent: {}
+[42.361715] (-) TimerEvent: {}
+[42.462179] (-) TimerEvent: {}
+[42.562515] (-) TimerEvent: {}
+[42.623052] (franka_fr3_arm_controllers) StdoutLine: {'line': b'[100%] Built target test_joint_impedance_controller\n'}
+[42.645434] (franka_fr3_arm_controllers) CommandEnded: {'returncode': 0}
+[42.646225] (franka_fr3_arm_controllers) JobProgress: {'identifier': 'franka_fr3_arm_controllers', 'progress': 'install'}
+[42.662669] (franka_fr3_arm_controllers) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers'], 'cwd': '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(franka_utils_3.10)'), ('HOSTNAME', 'rog'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/install/franka_robot_state_broadcaster/lib:/ros2_ws/install/franka_example_controllers/lib:/ros2_ws/install/franka_semantic_components/lib:/ros2_ws/install/franka_ign_ros2_control/lib:/ros2_ws/install/franka_hardware/lib:/ros2_ws/install/franka_gripper/lib:/ros2_ws/install/libfranka/lib:/ros2_ws/install/integration_launch_testing/lib:/ros2_ws/install/franka_msgs/lib:/ros2_ws/install/franka_gripper_wrapper/lib:/ros2_ws/install/aruco_msgs/lib:/ros2_ws/install/aruco/lib:/home/user/yktang/gello_software/ros2/install/franka_fr3_arm_controllers/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/user/.vscode-server/bin/7adae6a56e34cb64d08899664b814cf620465925/bin/helpers/browser.sh'), ('HOME', '/home/user'), ('CONDA_SHLVL', '2'), ('OLDPWD', '/home/user/yktang/gello_software'), ('TERM_PROGRAM_VERSION', '1.102.1'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-b5fc34f3-9db4-4450-a3e0-c13e98954635.sock'), ('ROS_PYTHON_VERSION', '3'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/home/user/yktang/gello_software/install:/ros2_ws/install:/home/user/yktang/gello_software/ros2/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-5b70bd84-6c94-481d-b897-7f131be332d3.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/ros2_ws/install/libfranka/lib/pkgconfig'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/ros2_ws/install/libfranka/bin:/ros2_ws/install/aruco_ros2/bin:/home/user/miniconda3/envs/franka_utils_3.10/bin:/home/user/miniconda3/condabin:/opt/ros/humble/bin:/home/user/.vscode-server/bin/7adae6a56e34cb64d08899664b814cf620465925/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-5b70bd84-6c94-481d-b897-7f131be332d3.sock","/home/user/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('CONDA_PREFIX_1', '/home/user/miniconda3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-5b70bd84-6c94-481d-b897-7f131be332d3.sock'), ('AMENT_PREFIX_PATH', '/home/user/yktang/gello_software/ros2/install:/ros2_ws/install/franka_ros2:/ros2_ws/install/franka_bringup:/ros2_ws/install/franka_robot_state_broadcaster:/ros2_ws/install/franka_example_controllers:/ros2_ws/install/franka_semantic_components:/ros2_ws/install/franka_gazebo_bringup:/ros2_ws/install/franka_ign_ros2_control:/ros2_ws/install/franka_fr3_moveit_config:/ros2_ws/install/franka_hardware:/ros2_ws/install/franka_gripper:/ros2_ws/install/integration_launch_testing:/ros2_ws/install/franka_msgs:/ros2_ws/install/franka_gripper_wrapper:/ros2_ws/install/franka_description:/ros2_ws/install/aruco_ros2:/ros2_ws/install/aruco_msgs:/ros2_ws/install/aruco:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher:/home/user/yktang/gello_software/ros2/install/franka_fr3_arm_controllers:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/user/miniconda3/bin/python'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/sh'), ('CONDA_DEFAULT_ENV', 'franka_utils_3.10'), ('PWD', '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers'), ('LC_ALL', 'C.UTF-8'), ('CONDA_EXE', '/home/user/miniconda3/bin/conda'), ('PYTHONPATH', '/home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher:/home/user/yktang/gello_software/ros2/install/lib/python3.10/site-packages:/home/balen/Projects/yktang/gello_software/ros2/build/franka_gello_state_publisher:/ros2_ws/install/franka_gripper/lib/python3.10/site-packages:/ros2_ws/install/franka_msgs/lib/python3.10/site-packages:/ros2_ws/install/franka_gripper_wrapper/lib/python3.10/site-packages:/ros2_ws/install/aruco_msgs/lib/python3.10/site-packages:/home/user/yktang/gello_software/install/gello/lib/python3.10/site-packages:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager/lib/python3.10/site-packages:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src:/home/user/yktang/gello_software/third_party/DynamixelSDK/python/src'), ('CONDA_PREFIX', '/home/user/miniconda3/envs/franka_utils_3.10'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/install/franka_ros2:/ros2_ws/install/franka_bringup:/ros2_ws/install/franka_robot_state_broadcaster:/ros2_ws/install/franka_example_controllers:/ros2_ws/install/franka_semantic_components:/ros2_ws/install/franka_gazebo_bringup:/ros2_ws/install/franka_ign_ros2_control:/ros2_ws/install/franka_fr3_moveit_config:/ros2_ws/install/franka_hardware:/ros2_ws/install/franka_gripper:/ros2_ws/install/libfranka:/ros2_ws/install/integration_launch_testing:/ros2_ws/install/franka_msgs:/ros2_ws/install/franka_gripper_wrapper:/ros2_ws/install/franka_description:/ros2_ws/install/aruco_ros2:/ros2_ws/install/aruco_msgs:/ros2_ws/install/aruco:/home/user/yktang/gello_software/ros2/install/franka_fr3_arm_controllers:/home/user/yktang/gello_software/ros2/install:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher:/opt/ros/humble')]), 'shell': False}
+[42.664247] (-) TimerEvent: {}
+[42.678155] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Install configuration: "Debug"\n'}
+[42.678987] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[42.679443] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers//franka_fr3_arm_controllers.xml\n'}
+[42.699425] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/lib/libfranka_fr3_arm_controllers.so\n'}
+[42.716216] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/include/franka_fr3_arm_controllers/joint_impedance_controller.hpp\n'}
+[42.734167] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/include/franka_fr3_arm_controllers/motion_generator.hpp\n'}
+[42.749426] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/config/controllers.yaml\n'}
+[42.764040] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/config/example_fr3_config.yaml\n'}
+[42.764335] (-) TimerEvent: {}
+[42.780005] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/config/example_fr3_duo_config.yaml\n'}
+[42.796286] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/config/fr3_config.yaml\n'}
+[42.811241] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/launch/franka.launch.py\n'}
+[42.826286] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/launch/franka_fr3_arm_controllers.launch.py\n'}
+[42.842217] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/environment/library_path.sh\n'}
+[42.856551] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/environment/library_path.dsv\n'}
+[42.864427] (-) TimerEvent: {}
+[42.874532] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/package_run_dependencies/franka_fr3_arm_controllers\n'}
+[42.892066] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/parent_prefix_path/franka_fr3_arm_controllers\n'}
+[42.915437] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/environment/ament_prefix_path.sh\n'}
+[42.951965] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/environment/ament_prefix_path.dsv\n'}
+[42.964565] (-) TimerEvent: {}
+[42.981297] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/environment/path.sh\n'}
+[43.010563] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/environment/path.dsv\n'}
+[43.040677] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/local_setup.bash\n'}
+[43.059562] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/local_setup.sh\n'}
+[43.064674] (-) TimerEvent: {}
+[43.077870] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/local_setup.zsh\n'}
+[43.095558] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/local_setup.dsv\n'}
+[43.112037] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/package.dsv\n'}
+[43.131013] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/packages/franka_fr3_arm_controllers\n'}
+[43.147045] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/controller_interface__pluginlib__plugin/franka_fr3_arm_controllers\n'}
+[43.163263] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[43.164754] (-) TimerEvent: {}
+[43.180493] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[43.199974] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[43.215924] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/cmake/franka_fr3_arm_controllersConfig.cmake\n'}
+[43.236395] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/cmake/franka_fr3_arm_controllersConfig-version.cmake\n'}
+[43.252968] (franka_fr3_arm_controllers) StdoutLine: {'line': b'-- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/package.xml\n'}
+[43.264865] (-) TimerEvent: {}
+[43.272591] (franka_fr3_arm_controllers) CommandEnded: {'returncode': 0}
+[43.301725] (franka_fr3_arm_controllers) JobEnded: {'identifier': 'franka_fr3_arm_controllers', 'rc': 0}
+[43.302552] (-) EventReactorShutdown: {}

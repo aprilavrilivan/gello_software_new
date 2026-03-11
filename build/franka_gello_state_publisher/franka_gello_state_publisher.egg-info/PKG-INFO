@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: franka-gello-state-publisher
+Version: 0.2.0
+Summary: Publishes the state of the GELLO teleoperation device.
+Home-page: UNKNOWN
+Maintainer: Franka Robotics GmbH
+Maintainer-email: support@franka.de
+License: MIT
+Platform: UNKNOWN
+
+UNKNOWN
+

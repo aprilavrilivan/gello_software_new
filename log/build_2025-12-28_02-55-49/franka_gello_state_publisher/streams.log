@@ -1,0 +1,29 @@
+[0.361s] Invoking command in '/home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher': CONDA_PROMPT_MODIFIER=(franka_utils_3.10) PYTHONPATH=/home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/yktang/gello_software/ros2/install/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/build --no-deps symlink_data
+[0.508s] running develop
+[0.570s] running egg_info
+[0.570s] creating franka_gello_state_publisher.egg-info
+[0.571s] writing franka_gello_state_publisher.egg-info/PKG-INFO
+[0.571s] writing dependency_links to franka_gello_state_publisher.egg-info/dependency_links.txt
+[0.571s] writing entry points to franka_gello_state_publisher.egg-info/entry_points.txt
+[0.571s] writing requirements to franka_gello_state_publisher.egg-info/requires.txt
+[0.571s] writing top-level names to franka_gello_state_publisher.egg-info/top_level.txt
+[0.571s] writing manifest file 'franka_gello_state_publisher.egg-info/SOURCES.txt'
+[0.572s] reading manifest file 'franka_gello_state_publisher.egg-info/SOURCES.txt'
+[0.572s] writing manifest file 'franka_gello_state_publisher.egg-info/SOURCES.txt'
+[0.573s] running build_ext
+[0.573s] Creating /home/user/yktang/gello_software/ros2/install/lib/python3.10/site-packages/franka-gello-state-publisher.egg-link (link to .)
+[0.574s] Installing gello_publisher script to /home/user/yktang/gello_software/ros2/install/lib/franka_gello_state_publisher
+[0.574s] 
+[0.574s] Installed /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher
+[0.574s] running symlink_data
+[0.574s] creating /home/user/yktang/gello_software/ros2/install/share/ament_index
+[0.574s] creating /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index
+[0.574s] creating /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/packages
+[0.574s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/resource/franka_gello_state_publisher -> /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/packages
+[0.574s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/package.xml -> /home/user/yktang/gello_software/ros2/install/share/franka_gello_state_publisher
+[0.575s] creating /home/user/yktang/gello_software/ros2/install/share/franka_gello_state_publisher/config
+[0.575s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/config/gello_config.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gello_state_publisher/config
+[0.575s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/config/example_fr3_duo_config.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gello_state_publisher/config
+[0.575s] creating /home/user/yktang/gello_software/ros2/install/share/franka_gello_state_publisher/launch
+[0.575s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/launch/main.launch.py -> /home/user/yktang/gello_software/ros2/install/share/franka_gello_state_publisher/launch
+[0.596s] Invoked command in '/home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher' returned '0': CONDA_PROMPT_MODIFIER=(franka_utils_3.10) PYTHONPATH=/home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/yktang/gello_software/ros2/install/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/build --no-deps symlink_data

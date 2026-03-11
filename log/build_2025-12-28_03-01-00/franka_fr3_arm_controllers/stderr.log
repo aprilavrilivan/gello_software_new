@@ -1,0 +1,26 @@
+[33mCMake Warning at CMakeLists.txt:40 (add_library):
+  Cannot generate a safe runtime search path for target
+  franka_fr3_arm_controllers because files in some directories may conflict
+  with libraries in implicit directories:
+
+    runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/user/miniconda3/envs/franka_utils_3.10/lib
+
+  Some of these libraries may not be found correctly.
+
+[0m
+[33mCMake Warning at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):
+  Cannot generate a safe runtime search path for target
+  test_joint_impedance_controller because files in some directories may
+  conflict with libraries in implicit directories:
+
+    runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/user/miniconda3/envs/franka_utils_3.10/lib
+
+  Some of these libraries may not be found correctly.
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)
+  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)
+  CMakeLists.txt:115 (ament_add_gtest)
+
+[0m

@@ -1,0 +1,3 @@
+[console_scripts]
+gello_publisher = franka_gello_state_publisher.gello_publisher:main
+

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers/libfranka_fr3_arm_controllers.so" "TARGETS" "franka_fr3_arm_controllers" "RUNTIME_DESTINATION" "bin" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib")

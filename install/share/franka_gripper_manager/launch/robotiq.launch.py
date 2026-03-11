@@ -1,0 +1,1 @@
+/home/user/yktang/gello_software/ros2/build/franka_gripper_manager/launch/robotiq.launch.py

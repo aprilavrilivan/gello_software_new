@@ -1,0 +1,1 @@
+/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers/ament_cmake_environment_hooks/local_setup.bash

@@ -1,0 +1,34 @@
+[0.474s] Invoking command in '/home/user/yktang/gello_software/ros2/build/franka_gripper_manager': CONDA_PROMPT_MODIFIER=(franka_utils_3.10) PYTHONPATH=/home/user/yktang/gello_software/ros2/build/franka_gripper_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/yktang/gello_software/ros2/install/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/build --no-deps symlink_data
+[0.652s] running develop
+[0.732s] running egg_info
+[0.732s] creating franka_gripper_manager.egg-info
+[0.732s] writing franka_gripper_manager.egg-info/PKG-INFO
+[0.732s] writing dependency_links to franka_gripper_manager.egg-info/dependency_links.txt
+[0.732s] writing entry points to franka_gripper_manager.egg-info/entry_points.txt
+[0.732s] writing requirements to franka_gripper_manager.egg-info/requires.txt
+[0.732s] writing top-level names to franka_gripper_manager.egg-info/top_level.txt
+[0.733s] writing manifest file 'franka_gripper_manager.egg-info/SOURCES.txt'
+[0.734s] reading manifest file 'franka_gripper_manager.egg-info/SOURCES.txt'
+[0.735s] writing manifest file 'franka_gripper_manager.egg-info/SOURCES.txt'
+[0.736s] running build_ext
+[0.736s] Creating /home/user/yktang/gello_software/ros2/install/lib/python3.10/site-packages/franka-gripper-manager.egg-link (link to .)
+[0.737s] Installing franka_gripper_client script to /home/user/yktang/gello_software/ros2/install/lib/franka_gripper_manager
+[0.737s] Installing robotiq_gripper_client script to /home/user/yktang/gello_software/ros2/install/lib/franka_gripper_manager
+[0.737s] 
+[0.738s] Installed /home/user/yktang/gello_software/ros2/build/franka_gripper_manager
+[0.738s] running symlink_data
+[0.738s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/resource/franka_gripper_manager -> /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/packages
+[0.738s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/package.xml -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager
+[0.738s] creating /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/config
+[0.738s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/config/example_fr3_duo_config_franka_hand.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/config
+[0.738s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/config/robotiq_controllers.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/config
+[0.738s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/config/example_fr3_duo_config_robotiq.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/config
+[0.738s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/config/example_fr3_config_robotiq.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/config
+[0.738s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/config/example_fr3_config_franka_hand.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/config
+[0.739s] creating /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/launch
+[0.739s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/launch/franka_gripper_client.launch.py -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/launch
+[0.739s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/launch/robotiq.launch.py -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/launch
+[0.739s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/launch/robotiq_gripper_controller_client.launch.py -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/launch
+[0.739s] creating /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/urdf
+[0.739s] symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/urdf/robotiq_2f_85_gripper.urdf.xacro -> /home/user/yktang/gello_software/ros2/install/share/franka_gripper_manager/urdf
+[0.762s] Invoked command in '/home/user/yktang/gello_software/ros2/build/franka_gripper_manager' returned '0': CONDA_PROMPT_MODIFIER=(franka_utils_3.10) PYTHONPATH=/home/user/yktang/gello_software/ros2/build/franka_gripper_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/yktang/gello_software/ros2/install/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/yktang/gello_software/ros2/build/franka_gripper_manager/build --no-deps symlink_data

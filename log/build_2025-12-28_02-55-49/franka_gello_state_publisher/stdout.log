@@ -1,0 +1,27 @@
+running develop
+running egg_info
+creating franka_gello_state_publisher.egg-info
+writing franka_gello_state_publisher.egg-info/PKG-INFO
+writing dependency_links to franka_gello_state_publisher.egg-info/dependency_links.txt
+writing entry points to franka_gello_state_publisher.egg-info/entry_points.txt
+writing requirements to franka_gello_state_publisher.egg-info/requires.txt
+writing top-level names to franka_gello_state_publisher.egg-info/top_level.txt
+writing manifest file 'franka_gello_state_publisher.egg-info/SOURCES.txt'
+reading manifest file 'franka_gello_state_publisher.egg-info/SOURCES.txt'
+writing manifest file 'franka_gello_state_publisher.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/user/yktang/gello_software/ros2/install/lib/python3.10/site-packages/franka-gello-state-publisher.egg-link (link to .)
+Installing gello_publisher script to /home/user/yktang/gello_software/ros2/install/lib/franka_gello_state_publisher
+
+Installed /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher
+running symlink_data
+creating /home/user/yktang/gello_software/ros2/install/share/ament_index
+creating /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index
+creating /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/packages
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/resource/franka_gello_state_publisher -> /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/packages
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/package.xml -> /home/user/yktang/gello_software/ros2/install/share/franka_gello_state_publisher
+creating /home/user/yktang/gello_software/ros2/install/share/franka_gello_state_publisher/config
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/config/gello_config.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gello_state_publisher/config
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/config/example_fr3_duo_config.yaml -> /home/user/yktang/gello_software/ros2/install/share/franka_gello_state_publisher/config
+creating /home/user/yktang/gello_software/ros2/install/share/franka_gello_state_publisher/launch
+symbolically linking /home/user/yktang/gello_software/ros2/build/franka_gello_state_publisher/launch/main.launch.py -> /home/user/yktang/gello_software/ros2/install/share/franka_gello_state_publisher/launch

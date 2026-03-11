@@ -1,0 +1,131 @@
+[0.044s] Invoking command in '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/user/yktang/gello_software/ros2/install:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher:/opt/ros/humble CONDA_PROMPT_MODIFIER=(franka_utils_3.10) /usr/bin/cmake /home/user/yktang/gello_software/ros2/src/franka_fr3_arm_controllers -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/yktang/gello_software/ros2/install
+[0.492s] -- The C compiler identification is GNU 12.1.0
+[0.756s] -- The CXX compiler identification is GNU 11.4.0
+[0.804s] -- Detecting C compiler ABI info
+[1.021s] -- Detecting C compiler ABI info - done
+[1.042s] -- Check for working C compiler: /home/user/miniconda3/envs/franka_utils_3.10/bin/cc - skipped
+[1.045s] -- Detecting C compile features
+[1.048s] -- Detecting C compile features - done
+[1.070s] -- Detecting CXX compiler ABI info
+[1.294s] -- Detecting CXX compiler ABI info - done
+[1.311s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.311s] -- Detecting CXX compile features
+[1.312s] -- Detecting CXX compile features - done
+[1.355s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.163s] -- Found Python3: /home/user/miniconda3/envs/franka_utils_3.10/bin/python3 (found version "3.10.18") found components: Interpreter 
+[2.298s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.506s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[2.710s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.739s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.778s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.824s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.890s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.083s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.098s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.437s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.520s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.653s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.705s] -- Looking for pthread.h
+[3.912s] -- Looking for pthread.h - found
+[3.913s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.143s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[4.145s] -- Found Threads: TRUE  
+[4.316s] -- Found controller_interface: 2.51.0 (/opt/ros/humble/share/controller_interface/cmake)
+[4.842s] -- Found franka_msgs: 2.0.2 (/ros2_ws/install/franka_msgs/share/franka_msgs/cmake)
+[4.929s] -- Found franka_semantic_components: 2.0.2 (/ros2_ws/install/franka_semantic_components/share/franka_semantic_components/cmake)
+[5.051s] -- Found moveit_core: 2.5.9 (/opt/ros/humble/share/moveit_core/cmake)
+[5.242s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[5.400s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[5.494s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[5.793s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[5.941s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[5.941s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[6.538s] -- Found ament_cmake_gtest: 1.3.11 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[6.559s] -- Found ament_cmake_clang_format: 0.12.12 (/opt/ros/humble/share/ament_cmake_clang_format/cmake)
+[6.578s] -- Found ament_cmake_copyright: 0.12.12 (/opt/ros/humble/share/ament_cmake_copyright/cmake)
+[6.591s] -- Found ament_cmake_cppcheck: 0.12.12 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[6.606s] -- Found ament_cmake_lint_cmake: 0.12.12 (/opt/ros/humble/share/ament_cmake_lint_cmake/cmake)
+[6.617s] -- Found ament_cmake_xmllint: 0.12.12 (/opt/ros/humble/share/ament_cmake_xmllint/cmake)
+[6.646s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[6.894s] -- Configuring done
+[7.044s] [33mCMake Warning at CMakeLists.txt:40 (add_library):
+[7.044s]   Cannot generate a safe runtime search path for target
+[7.044s]   franka_fr3_arm_controllers because files in some directories may conflict
+[7.044s]   with libraries in implicit directories:
+[7.044s] 
+[7.044s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[7.045s]       /home/user/miniconda3/envs/franka_utils_3.10/lib
+[7.045s] 
+[7.045s]   Some of these libraries may not be found correctly.
+[7.045s] 
+[7.045s] [0m
+[7.119s] [33mCMake Warning at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):
+[7.119s]   Cannot generate a safe runtime search path for target
+[7.120s]   test_joint_impedance_controller because files in some directories may
+[7.120s]   conflict with libraries in implicit directories:
+[7.120s] 
+[7.120s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[7.120s]       /home/user/miniconda3/envs/franka_utils_3.10/lib
+[7.120s] 
+[7.120s]   Some of these libraries may not be found correctly.
+[7.120s] Call Stack (most recent call first):
+[7.120s]   /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)
+[7.120s]   /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)
+[7.120s]   CMakeLists.txt:115 (ament_add_gtest)
+[7.120s] 
+[7.121s] [0m
+[7.129s] -- Generating done
+[7.157s] -- Build files have been written to: /home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers
+[7.185s] Invoked command in '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/user/yktang/gello_software/ros2/install:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher:/opt/ros/humble CONDA_PROMPT_MODIFIER=(franka_utils_3.10) /usr/bin/cmake /home/user/yktang/gello_software/ros2/src/franka_fr3_arm_controllers -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/yktang/gello_software/ros2/install
+[7.190s] Invoking command in '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/user/yktang/gello_software/ros2/install:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher:/opt/ros/humble CONDA_PROMPT_MODIFIER=(franka_utils_3.10) /usr/bin/cmake --build /home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers -- -j16 -l16
+[7.354s] [ 18%] [32mBuilding CXX object CMakeFiles/franka_fr3_arm_controllers.dir/src/motion_generator.cpp.o[0m
+[7.355s] [ 18%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[7.355s] [ 27%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[7.356s] [ 36%] [32mBuilding CXX object CMakeFiles/franka_fr3_arm_controllers.dir/src/joint_impedance_controller.cpp.o[0m
+[9.890s] [ 45%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[10.242s] [ 45%] Built target gtest_main
+[15.891s] [ 54%] [32m[1mLinking CXX static library libgtest.a[0m
+[16.175s] [ 54%] Built target gtest
+[26.709s] [ 63%] [32m[1mLinking CXX shared library libfranka_fr3_arm_controllers.so[0m
+[27.951s] [ 63%] Built target franka_fr3_arm_controllers
+[27.995s] [ 81%] [32mBuilding CXX object CMakeFiles/test_joint_impedance_controller.dir/test/invalid_configuration_test.cpp.o[0m
+[27.995s] [ 81%] [32mBuilding CXX object CMakeFiles/test_joint_impedance_controller.dir/test/test_joint_impedance_controller.cpp.o[0m
+[28.000s] [ 90%] [32mBuilding CXX object CMakeFiles/test_joint_impedance_controller.dir/test/setup_test.cpp.o[0m
+[41.525s] [100%] [32m[1mLinking CXX executable test_joint_impedance_controller[0m
+[42.622s] [100%] Built target test_joint_impedance_controller
+[42.644s] Invoked command in '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/user/yktang/gello_software/ros2/install:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher:/opt/ros/humble CONDA_PROMPT_MODIFIER=(franka_utils_3.10) /usr/bin/cmake --build /home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers -- -j16 -l16
+[42.662s] Invoking command in '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/user/yktang/gello_software/ros2/install:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher:/opt/ros/humble CONDA_PROMPT_MODIFIER=(franka_utils_3.10) /usr/bin/cmake --install /home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers
+[42.677s] -- Install configuration: "Debug"
+[42.678s] -- Execute custom install script
+[42.678s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers//franka_fr3_arm_controllers.xml
+[42.698s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/lib/libfranka_fr3_arm_controllers.so
+[42.715s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/include/franka_fr3_arm_controllers/joint_impedance_controller.hpp
+[42.733s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/include/franka_fr3_arm_controllers/motion_generator.hpp
+[42.748s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/config/controllers.yaml
+[42.763s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/config/example_fr3_config.yaml
+[42.779s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/config/example_fr3_duo_config.yaml
+[42.795s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/config/fr3_config.yaml
+[42.810s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/launch/franka.launch.py
+[42.825s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/launch/franka_fr3_arm_controllers.launch.py
+[42.841s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/environment/library_path.sh
+[42.855s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/environment/library_path.dsv
+[42.873s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/package_run_dependencies/franka_fr3_arm_controllers
+[42.891s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/parent_prefix_path/franka_fr3_arm_controllers
+[42.914s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/environment/ament_prefix_path.sh
+[42.951s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/environment/ament_prefix_path.dsv
+[42.980s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/environment/path.sh
+[43.009s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/environment/path.dsv
+[43.039s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/local_setup.bash
+[43.058s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/local_setup.sh
+[43.076s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/local_setup.zsh
+[43.094s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/local_setup.dsv
+[43.111s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/package.dsv
+[43.130s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/packages/franka_fr3_arm_controllers
+[43.146s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/ament_index/resource_index/controller_interface__pluginlib__plugin/franka_fr3_arm_controllers
+[43.162s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/cmake/ament_cmake_export_include_directories-extras.cmake
+[43.179s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/cmake/ament_cmake_export_libraries-extras.cmake
+[43.199s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/cmake/ament_cmake_export_dependencies-extras.cmake
+[43.214s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/cmake/franka_fr3_arm_controllersConfig.cmake
+[43.235s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/cmake/franka_fr3_arm_controllersConfig-version.cmake
+[43.252s] -- Symlinking: /home/user/yktang/gello_software/ros2/install/share/franka_fr3_arm_controllers/package.xml
+[43.271s] Invoked command in '/home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/user/yktang/gello_software/ros2/install:/home/user/yktang/gello_software/ros2/install/franka_gripper_manager:/home/user/yktang/gello_software/ros2/install/franka_gello_state_publisher:/opt/ros/humble CONDA_PROMPT_MODIFIER=(franka_utils_3.10) /usr/bin/cmake --install /home/user/yktang/gello_software/ros2/build/franka_fr3_arm_controllers
